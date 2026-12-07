@@ -82,7 +82,7 @@ impl DesktopConfig {
     pub fn monitor(&mut self, spec: impl Into<String>) -> Result<(), DesktopError> {
         let spec = spec.into();
         let ok = spec.split(',').count() >= 4
-            && spec.split(',').nth(1).map_or(false, |m| {
+            && spec.split(',').nth(1).is_some_and(|m| {
                 let m = m.trim();
                 (m.contains('x') && m.contains('@'))
                     || matches!(m, "preferred" | "highres" | "highrr")

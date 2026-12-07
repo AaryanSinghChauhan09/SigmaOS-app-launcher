@@ -242,3 +242,5 @@ impl Component {
         self.name
     }
 }
+
+pub mod desktop;

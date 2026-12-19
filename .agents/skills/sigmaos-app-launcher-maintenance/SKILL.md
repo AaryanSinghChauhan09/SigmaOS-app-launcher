@@ -1,6 +1,6 @@
 ---
 name: sigmaos-app-launcher-maintenance
-description: Maintain SigmaOS-app-launcher (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-app-launcher (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-app-launcher Maintenance & Parity Skill

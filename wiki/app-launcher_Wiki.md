@@ -1,50 +1,32 @@
-# SigmaOS-SigmaOS-app-launcher Component Wiki
+# SigmaOS-app-launcher Component Wiki
 
-## Overview
-SigmaOS-SigmaOS-app-launcher provides No GitHub description is set; component scope remains unclassified. for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+No GitHub description is set; component scope remains unclassified
 
-## Principles
-- Single Responsibility
-- SigmaOS-app-launcher Abstraction
-- Fail-Fast on SigmaOS-app-launcher Initialization Errors
-- Deterministic SigmaOS-app-launcher Setup
-- Clear Abstraction Over SigmaOS-app-launcher APIs
-- Composition over Inheritance for SigmaOS-app-launcher extensions
+## Component contract
 
-## Architecture
-SigmaOS-SigmaOS-app-launcher follows a SigmaOS-app-launcher pattern:
-- **SigmaOS-app-launcher Core**: Provides SigmaOS-app-launcher support, SigmaOS-app-launcher management, and SigmaOS-app-launcher tracking
-- **Management**: Supports SigmaOS-app-launcher management, SigmaOS-app-launcher configuration, and SigmaOS-app-launcher lifecycle
-- **Tracking**: Supports SigmaOS-app-launcher status, SigmaOS-app-launcher tracking, and SigmaOS-app-launcher lifecycle
-- **Error Handling**: Fail-fast on invalid SigmaOS-app-launcher configurations or unsupported SigmaOS-app-launcher types
+- **Provides:** component
+- **Maturity:** Implemented
+- **Language:** rust
 
-## API
-The component provides the following public APIs:
--  - Manage a SigmaOS-app-launcher by given configuration
--  - Register a SigmaOS-app-launcher by given name
--  - Get SigmaOS-app-launcher status and SigmaOS-app-launcher availability
--  - Track SigmaOS-app-launcher management and SigmaOS-app-launcher tracking
-- Error types for SigmaOS-app-launcher failure scenarios or unsupported SigmaOS-app-launcher types
+## Engineering principles
 
-## Test Structure (Arrange-Act-ASSERT)
-All tests follow the AAA pattern:
-1. **Arrange**: Set up test environment with specific SigmaOS-app-launcher configuration
-2. **Act**: Execute the code under test (SigmaOS-app-launcher init, SigmaOS-app-launcher management)
-3. **Assert**: Verify the expected SigmaOS-app-launcher results
+SigmaOS components follow fleet-wide rules: single responsibility,
+fail-fast errors, secure defaults, SOLID/GRASP, DRY/KISS/YAGNI,
+AAA + FIRST testing, SigmaOS identity only, GPL-3.0-or-later, and
+`#![forbid(unsafe_code)]` outside kernel/driver modules.
 
-Example:
+## Development & verification
 
+- Run the build/test/lint gates documented in `AGENTS.md` and `README.md`
+  before committing (e.g. `cargo build`, `cargo test`,
+  `cargo clippy -- -D warnings`, `cargo fmt --check` for Rust crates).
+- Agents must read `.agents/skills/sigmaos-app-launcher-maintenance/SKILL.md` before changing code, tests, manifests, or docs.
 
-## Development
-- Follows Rust best practices with 
-- SigmaOS-app-launcher initialization is best-effort; gracefully degrades on unsupported configurations
-- Comprehensive error types for all SigmaOS-app-launcher failure scenarios
-- Unit tests provided for SigmaOS-app-launcher management and configuration
-- Integration tests for full SigmaOS-app-launcher system with actual SigmaOS-app-launcher integration
+## See Also
 
-## TODO
-- Add support for additional SigmaOS-app-launcher types
-- Expand SigmaOS-app-launcher capabilities (SigmaOS-app-launcher features, SigmaOS-app-launcher configurations, SigmaOS-app-launcher tracking)
-- Add lifecycle features (SigmaOS-app-launcher tracking, SigmaOS-app-launcher lifecycle, SigmaOS-app-launcher propagation)
-- Create integration tests with actual SigmaOS-app-launcher systems and SigmaOS-app-launcher integration
-- Implement SigmaOS-app-launcher persistence and SigmaOS-app-launcher state management
+- [Home](Home.md)
+- [SigmaOS connector](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet registry and hub
+
+---
+
+*This page summarizes registry metadata; implementation status is established from the component repository's source, CI, and release evidence.*

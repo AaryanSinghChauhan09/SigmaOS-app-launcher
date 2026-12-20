@@ -1,6 +1,6 @@
 # SigmaOS-app-launcher
 
-No GitHub description is set; component scope remains unclassified.
+.desktop entry parser and application launcher model.
 
 ## Overview
 

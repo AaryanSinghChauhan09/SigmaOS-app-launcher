@@ -3,7 +3,7 @@ name = "SigmaOS-app-launcher"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "No GitHub description is set; component scope remains unclassified."
+description = ".desktop entry parser and application launcher model"
 upstream = []
 
 [contract]

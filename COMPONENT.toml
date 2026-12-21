@@ -7,7 +7,7 @@ description = ".desktop entry parser and application launcher model"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-app-launcher"]
 depends_on = []
 
 [maturity]

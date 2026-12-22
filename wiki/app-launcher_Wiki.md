@@ -4,7 +4,7 @@
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-app-launcher`
 - **Maturity:** Implemented
 - **Language:** rust
 

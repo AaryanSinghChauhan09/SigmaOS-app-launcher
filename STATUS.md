@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** .desktop entry parser and application launcher model.
+- **Description:** .desktop entry parser and application launcher model
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-app-launcher` · Version `0.1.0` · Kind `launcher` · Category `Desktop`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-app-launcher` code, tests, manifests,
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "component" |
+| **Provides** | "sigmaos-app-launcher" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
